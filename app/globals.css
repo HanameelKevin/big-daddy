@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  background-color: #fffcf0; /* Light yellow tint */
+  color: #1a1a1a;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-red-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-red-700 transition-all flex items-center justify-center gap-2 active:scale-95 shadow-lg shadow-red-200;
+  }
+  .btn-secondary {
+    @apply bg-yellow-400 text-red-900 border-2 border-yellow-500 px-6 py-3 rounded-xl font-semibold hover:bg-yellow-500 transition-all flex items-center justify-center gap-2 active:scale-95;
+  }
+  .card {
+    @apply bg-white p-8 rounded-2xl shadow-sm border border-yellow-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300;
+  }
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at top right, #3b82f6, #1e3a8a);
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
